@@ -1,9 +1,0 @@
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.env
-*.db
-*.sqlite3
-generated_files/
-.DS_Store
